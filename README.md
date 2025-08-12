@@ -1,0 +1,1 @@
+I will extend this game to graphics maybe and user input if i get some time to build it. Busy at the moment in exams and exhibition at university. But i loved building the logic for this one.
